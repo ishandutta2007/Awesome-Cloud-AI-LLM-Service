@@ -235,6 +235,12 @@ Explore the open-source AI ecosystem, sorted in descending order by GitHub Starg
   *Trade-off*: Younger project in active development.  
   *Best for*: Infrastructure engineers and DevOps teams desiring correlated software and hardware observability.
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+  🚪 **MIT-licensed, self-hosted AI API gateway and token relay** `License: MIT`  
+  *Overview*: A Go (Kratos) and React gateway that exposes OpenAI- and Anthropic-compatible APIs and converts between the two protocols.  
+  *Key Features*: Multi-upstream key pools with automatic failover, per-model, per-group, and per-customer pricing, prepaid balance holds and settlement, and RPM/TPM rate limits.  
+  *Best for*: Teams that want to self-host an AI API gateway and bill usage from prepaid balances.
+
 ---
 
 ## 🛠️ Architectural Blueprints &amp; Stacks
